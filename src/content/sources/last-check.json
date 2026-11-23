@@ -1,0 +1,258 @@
+{
+  "format": "claude-forge-source-check",
+  "version": 1,
+  "checks": {
+    "src-anthropics-skills": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "1741c3e8c96973f4c283bb9bac1c9dc962c4100204c45b3d1c93b93d45a53e0e",
+      "error": null
+    },
+    "src-claude-code-skills": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "ef07478a92bf68f69bf8f450354cea2a384cc1a64b3ad58d1586882b9fb9191e",
+      "error": null
+    },
+    "src-obra-superpowers": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "be71154d747b5c7fb25d6f7dea0172063b39da46f7306fa28cdafc576ce08f3b",
+      "error": null
+    },
+    "src-getsentry-skills": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "ecb423ac6424664abb403dfd6a27a818e44b262762a9f94e5c0f72cd585d136e",
+      "error": null
+    },
+    "src-vercel-agent-skills": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "c8abe67cad98de60290c8b48f2535754072511d95650475eec8b0654d99a0e6a",
+      "error": null
+    },
+    "src-playwright-mcp": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "d4bf98036ce56ab8f1c01b875420c08f89f4a25773fe6d566fa5c926227c768b",
+      "error": null
+    },
+    "src-mcp-servers": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "c033cb928699dcad391f5668d9681bedbb8439484ccf7639ba77a4da232f1ac9",
+      "error": null
+    },
+    "src-claude-code-repo": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "7251d1959bb12c58b9a0838079567fc7f228cde0b5c8cb9332d3a5b16ea990bc",
+      "error": null
+    },
+    "src-agent-sdk-overview": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "42b6041d01b2f253713444ce14729fb6896dcbca8e842ebfd73b46f65caeba8f",
+      "error": null
+    },
+    "src-models-overview": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "2b9d3c72532193df47ca28096726de1ee3a3df92d1c893aeb8f2bda9e6164cfb",
+      "error": null
+    },
+    "src-openai-agents-python": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "49d6425e28dd7a8a324166bf0eabbf7e1f54c9fde7156fd2e71f4460482357b6",
+      "error": null
+    },
+    "src-langgraph": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "a7bc81ef79bc71f8a5e868e4d803dbe4a528487b6965d9cdbe00550fed978115",
+      "error": null
+    },
+    "src-aider": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "55ab69cab72653dfcee1b51b4459d64ad6d8309809dfaf2e08d4e2d93057e2e5",
+      "error": null
+    },
+    "src-claude-code-action": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "4a19721e98b61b7fafeb6070ab9fb9badbb3bd128250436d5e44cd9a8dfb662e",
+      "error": null
+    },
+    "src-mcp-spec-repo": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "0e1c7309c234038c07b2edafeffc6f2e72644e9ecfb743bc84dc2860eba9cfdb",
+      "error": null
+    },
+    "src-building-agents": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": "https://www.anthropic.com/research/building-effective-agents",
+      "bodyHash": "2a77cf3a0b413483d946424d7cd7f234ecf4d90b8880db0e939e224fce843f58",
+      "error": null
+    },
+    "src-context-engineering": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+      "bodyHash": "333129a2b738add2e02aa184b228f35f95398b1f82577d286034a2c5d4cd4251",
+      "error": null
+    },
+    "src-evals": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+      "bodyHash": "be3a648855d4d14a032198b688ea92218a2db09aafd0ca8622e6a253874e04ad",
+      "error": null
+    },
+    "src-writing-tools": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": "https://www.anthropic.com/research/writing-tools-for-agents",
+      "bodyHash": "1241203a718af9dfd49303ea5441da4a6451288171ebb0b8470d151e5dd7c8b3",
+      "error": null
+    },
+    "src-multi-agent": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": "https://www.anthropic.com/research/multi-agent-research-system",
+      "bodyHash": "b7b485141140c9447bb0f5ae071f66c070e0c0f2f46fada64e87d9a60b81eea6",
+      "error": null
+    },
+    "src-mcp-docs-site": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
+      "bodyHash": "fae0a4fa7554c666240796a00a22f7c94a9be2343612db49c9b7a36686ab73ce",
+      "error": null
+    },
+    "src-openai-agents-docs": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "418aad0de89bcbc0f440490324cc4040296923cd58e2ad29f2e4572ad82b67de",
+      "error": null
+    },
+    "src-owasp-genai": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "466f87434e369b9d1ddb46798c048f054457e5f8fba8964227b9e992f50631e1",
+      "error": null
+    },
+    "src-google-ai-docs": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": "https://aistudio.google.com/docs/function-calling",
+      "bodyHash": "958f655cbaed46a66599399a7ebc51bcf46a3d554868cea83600914d5617e1c8",
+      "error": null
+    },
+    "src-tool-use": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "1bee5da2edc38b2d0b6d126c3e49895be8ff900d6765cea7a368aa2c24a3a21f",
+      "error": null
+    },
+    "src-handle-tool-calls": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "0e77e56317bee1684f01c073b2426874ced58a8a43706aff37447a149224b1ab",
+      "error": null
+    },
+    "src-structured-outputs": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "79dced3c6c27e75cd84de670f158f959a4325da651c3e677e6d6dd605489cc96",
+      "error": null
+    },
+    "src-prompting-practices": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "2c1343559aa996379663bfdf1c134fe12e31d69a16ff02954caa1accbc7a53d1",
+      "error": null
+    },
+    "src-develop-tests": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "556f4a7c978a5dc52bc5fdbe7afd72b4b41447ac1ece50582e68062b655812ec",
+      "error": null
+    },
+    "src-mitigate-injection": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "4aa3fd6cf4bd6e06d4e9cd1f5a58f9fded99a0d29ec04cef5938de6e3c0c475b",
+      "error": null
+    },
+    "src-contextual-retrieval": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": "https://www.anthropic.com/research/contextual-retrieval",
+      "bodyHash": "d48ec555bc890c5e89ad94e6b73d1934e3f028a4b24191c6c5115dc4c19798fa",
+      "error": null
+    },
+    "src-long-running-harness": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+      "bodyHash": "2dd9812b4f9fd220e79b44b8d632991cd9543a301545be4e4ce3ddfbf18070b7",
+      "error": null
+    },
+    "src-mcp-spec": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": "https://modelcontextprotocol.io/specification/2026-07-28",
+      "bodyHash": "a41325daffa4906712b3bb7aad438d771a69d8920aed6572e8258ddebe78bd37",
+      "error": null
+    },
+    "src-mcp-security": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices",
+      "bodyHash": "89413de9da1e7c7db9f5f448820331dfa810ca22601b5faffc12ae69564bdd6e",
+      "error": null
+    },
+    "src-owasp-llm01": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": null,
+      "bodyHash": "25c722233cf1165e053cc13733fa8c31e4d2d20812f1d69cef35b67a38652391",
+      "error": null
+    },
+    "src-gemini-structured": {
+      "checkedAt": "2026-11-23",
+      "httpStatus": 200,
+      "redirectedTo": "https://aistudio.google.com/docs/structured-output",
+      "bodyHash": "72320f4ff4927e944e1e39199f4dd52c9bb3cf4d8c1a2648494b834b4c9142ba",
+      "error": null
+    }
+  }
+}
